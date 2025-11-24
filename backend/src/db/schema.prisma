@@ -1,0 +1,34 @@
+model Hospital {
+  id          Int      @id @default(autoincrement())
+  name        String
+  location    String
+  bedsAvailable Int
+  rooms       Room[]
+}
+
+model Room {
+  id          Int      @id @default(autoincrement())
+  hospitalId  Int
+  roomNumber  String
+  type        String
+  price       Float
+  isAvailable Boolean
+  hospital    Hospital  @relation(fields: [hospitalId], references: [id])
+}
+
+model Booking {
+  id          Int      @id @default(autoincrement())
+  roomId      Int
+  userId      Int
+  startDate   DateTime
+  endDate     DateTime
+  totalCost   Float
+  room        Room      @relation(fields: [roomId], references: [id])
+}
+
+model User {
+  id          Int      @id @default(autoincrement())
+  name        String
+  email       String    @unique
+  bookings    Booking[]
+}

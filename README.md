@@ -1,7 +1,7 @@
-# HealAura
+# Hospital Booking Workspace
 
 ## Overview
-The HealAura is a comprehensive application designed to facilitate the search for hospitals, view available beds and rooms, manage bookings, and plan budgets. The application features a frontend built with React and a backend powered by Node.js and Express, ensuring a seamless user experience with real-time data updates.
+The Hospital Booking Workspace is a comprehensive application designed to facilitate the search for hospitals, view available beds and rooms, manage bookings, and plan budgets. The application features a frontend built with React and a backend powered by Node.js and Express, ensuring a seamless user experience with real-time data updates.
 
 ## Features
 - **Search Hospitals**: Users can search for hospitals based on various criteria.
@@ -35,7 +35,7 @@ The project is organized into the following main directories:
 
 1. Clone the repository:
    ```
-   git clone <https://github.com/enigmahacker/Technologia_Club_Project_INSURGENCY.git>
+   git clone <repository-url>
    cd hospital-booking-workspace
    ```
 
